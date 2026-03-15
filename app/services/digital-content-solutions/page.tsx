@@ -11,6 +11,8 @@ import { Icon } from '@iconify/react';
 import ServicesSection from '@/components/ui/services-section-DigitalSolution';
 import { cn } from '@/lib/utils';
 import ConsultationSection from '@/components/ConsultationSection';
+import OurProvenProcess from '@/components/ui/OurProvenProcess';
+import TestimonialsSection from '@/components/ui/TestimonialsSection';
 // import Reviews from "@/components/ui/reviews";
 // import TechStackSection from '@/components/ui/TechStack-AI';
 import { ExpandableCardDemo } from '@/components/ui/AI-development-roadmap';
@@ -36,7 +38,7 @@ const stagger = {
 const industries01 = [
   {
     id: 1,
-    title: 'Healthcare',
+    title: 'Education & EdTech',
     description: 'Enhancing patient outcomes with predictive analytics and intelligent diagnostics solutions.',
     imageUrl: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=400&h=250&fit=crop&auto=format',
     readMoreUrl: '/industries/healthcare',
@@ -45,7 +47,7 @@ const industries01 = [
   },
   {
     id: 2,
-    title: 'Finance',
+    title: 'Corporate & Enterprises',
     description: 'Detect fraud, manage risks, and optimize financial decision-making effectively.',
     imageUrl: '/images/hack-capital-uv5_bsypFUM-unsplash.jpg', // ✅ local image
     readMoreUrl: '/industries/finance',
@@ -54,7 +56,7 @@ const industries01 = [
   },
   {
     id: 3,
-    title: 'Retail & E-commerce',
+    title: 'Publishing & Media',
     description: 'Drive personalized experiences and recommendations for better customer engagement.',
     imageUrl: '/images/shoper-slLo94wES2M-unsplash.jpg', // ✅ local image
     readMoreUrl: '/industries/retail-ecommerce',
@@ -63,16 +65,16 @@ const industries01 = [
   },
   {
     id: 4,
-    title: 'Manufacturing',
+    title: 'Healthcare & Life Sciences',
     description: 'Optimize processes and reduce downtime with predictive maintenance solutions.',
-    imageUrl: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?w=400&h=250&fit=crop&auto=format',
+    imageUrl: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=400&h=250&fit=crop&auto=format',
     readMoreUrl: '/industries/manufacturing',
     icon: Factory,
     color: 'bg-blue-50 text-blue-600'
   },
   {
     id: 5,
-    title: 'IT & Software',
+    title: 'IT & Technology',
     description: 'Accelerate development cycles and improve quality with AI-powered automation.',
     imageUrl: '/images/scott-graham-5fNmWej4tAA-unsplash.jpg', // ✅ local image
     readMoreUrl: '/industries/it-software',
@@ -81,21 +83,12 @@ const industries01 = [
   },
   {
     id: 6,
-    title: 'Logistics & Supply Chain',
+    title: 'Government & Public Sector',
     description: 'Optimize routes, forecast demand, and improve operational efficiency with AI.',
     imageUrl: 'https://images.unsplash.com/photo-1502673530728-f79b4cab31b1?w=400&h=250&fit=crop&auto=format',
     readMoreUrl: '/industries/logistics-supply',
     icon: Truck,
     color: 'bg-orange-50 text-orange-600'
-  },
-  {
-    id: 7,
-    title: 'Education',
-    description: 'Enhancing learning outcomes with intelligent analytics and adaptive AI solutions.',
-    imageUrl: 'https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&h=250&fit=crop&auto=format',
-    readMoreUrl: '/industries/education',
-    icon: GraduationCap,
-    color: 'bg-purple-50 text-purple-600'
   }
 ];
 
@@ -236,13 +229,13 @@ export default function AIMlDevelopmentPage() {
           <div className="max-w-7xl mx-auto px-4 py-12">
             {/* Section Heading */}
             <div className="text-center mb-12">
-              <h3 className="text-red-600 font-medium uppercase tracking-wide text-xs sm:text-sm block mb-2">
+              <h3 className="text-[#2562E9] font-medium uppercase tracking-wide text-xs sm:text-sm block mb-2">
                 Industries We Serve
               </h3>
               <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-2 md:mb-4 text-gray-900 dark:text-white">
                Empowering Businesses with Advanced Digital Content Solutions
               </h2>
-              <div className="h-1 w-20 bg-red-600 mx-auto mt-4 mb-6"></div>
+              <div className="h-1 w-20 bg-red-600 mx-auto mt-4 mb-6"> </div>
               <p className="max-w-xl mx-auto text-sm sm:text-base text-gray-700 dark:text-gray-300">
                 Delivering scalable, accessible, and engaging digital content solutions that help organizations transform learning, training, and knowledge delivery for the modern digital world.
               </p>
@@ -310,166 +303,92 @@ export default function AIMlDevelopmentPage() {
 
 
     {/* Our Commitment & Guarantee */}
+   
 <section className="py-20 px-6 md:px-16 bg-white">
+  <div className="max-w-6xl mx-auto">
+    <div className="text-center mb-8">
+      <h3 className="text-[#1D4ED8] font-medium uppercase tracking-wide text-xs sm:text-sm block mb-2">
+        ASSURANCE TO YOU
+      </h3>
+      <h2 className="text-3xl md:text-4xl font-extrabold mb-2 text-black">
+        Our Commitment & Guarantee
+      </h2>
+      <div className="w-32 h-1 mx-auto bg-[#DC2626] rounded-full mb-4" />
+      <p className="text-gray-600 max-w-2xl mx-auto text-base md:text-lg font-medium">
+        We promise consistent excellence for delivering on time, supporting you always, and ensuring every project is handled with care and integrity.
+      </p>
+    </div>
 
-          <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-8">
-              <h2 className="text-3xl md:text-4xl font-extrabold mb-2 text-black">Our Commitment & Guarantee</h2>
-              <div className="w-32 h-1 mx-auto bg-gradient-to-r from-blue-800 via-blue-800 to-blue-800 rounded-full mb-4" />
-              <p className="text-gray-600 max-w-2xl mx-auto text-base md:text-lg font-medium">
-               We promise consistent excellence for delivering on time, supporting you always, and ensuring every project is handled with care and integrity.
-              </p>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mt-10">
-              {[
-                {
-                  icon: <CheckCircle className="w-10 h-10 text-blue-800" />,
-                  title: '100% Transparency',
-                  desc: 'Clear, honest communication and full project visibility from start to finish.'
-                },
-                {
-                  icon: <Clock className="w-10 h-10 text-blue-800" />,
-                  title: 'On-Time Delivery',
-                  desc: '95%+ of our projects launch on schedule, so you can plan with confidence.'
-                },
-                {
-                  icon: <Gift className="w-10 h-10 text-blue-800" />,
-                  title: '30 Days Free Support',
-                  desc: 'Enjoy complimentary post-launch support for a smooth transition.'
-                },
-                {
-                  icon: <Shuffle className="w-10 h-10 text-blue-800" />,
-                  title: 'Flexible Engagements',
-                  desc: 'Choose a partnership model that fits your business and budget.'
-                },
-                {
-                  icon: <Headphones className="w-10 h-10 text-blue-800" />,
-                  title: '24/7 Expert Help',
-                  desc: 'Our team is always available to assist you, day or night.'
-                }
-              ].map((item, idx) => (
-                <motion.div
-                  key={item.title}
-                  initial={{ opacity: 0, y: 40, scale: 0.95 }}
-                  whileInView={{ opacity: 1, y: 0, scale: 1 }}
-                  viewport={{ once: true, amount: 0.2 }}
-                  transition={{ duration: 0.6, delay: idx * 0.08 }}
-                  whileHover={{ scale: 1.04, boxShadow: '0 4px 32px 0 rgba(30,64,175,0.10)', borderColor: '#1e40af', backgroundColor: 'rgba(30,64,175,0.04)' }}
-                  className={cn(
-                    "flex flex-col items-center justify-center text-center gap-4 bg-white/70 backdrop-blur-md rounded-2xl shadow-lg px-6 py-8 min-w-0 border border-blue-100 transition-all duration-200 hover:bg-blue-50/60 hover:border-blue-800 hover:shadow-xl",
-                    "sm:gap-3 md:gap-4"
-                  )}
-                >
-                  <div className="flex items-center justify-center mb-0">
-                    {item.icon}
-                  </div>
-                  <h3 className="text-base md:text-lg font-semibold text-blue-900 mb-1 uppercase tracking-wide">{item.title}</h3>
-                  <p className="text-sm md:text-base text-gray-600 leading-relaxed max-w-xs">{item.desc}</p>
-                </motion.div>
-              ))}
-            </div>
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mt-10">
+      {[
+        {
+          icon: <CheckCircle className="w-10 h-10 text-blue-800" />,
+          title: '100% Transparency',
+          // desc: 'Clear, honest communication and full project visibility from start to finish.'
+        },
+        {
+          icon: <Clock className="w-10 h-10 text-blue-800" />,
+          title: 'On-Time Delivery',
+          // desc: '95%+ of our projects launch on schedule, so you can plan with confidence.'
+        },
+        {
+          icon: <Gift className="w-10 h-10 text-blue-800" />,
+          title: '30 Days Free Support',
+          // desc: 'Enjoy complimentary post-launch support for a smooth transition.'
+        },
+        {
+          icon: <Shuffle className="w-10 h-10 text-blue-800" />,
+          title: 'Flexible Engagements',
+          // desc: 'Choose a partnership model that fits your business and budget.'
+        },
+        {
+          icon: <Headphones className="w-10 h-10 text-blue-800" />,
+          title: (
+            <>
+              24/7
+              <br />
+              Support
+            </>
+          ),
+          // desc: 'Our team is always available to assist you, day or night.'
+        }
+      ].map((item, idx) => (
+        <motion.div
+          key={idx}
+          initial={{ opacity: 0, y: 40, scale: 0.95 }}
+          whileInView={{ opacity: 1, y: 0, scale: 1 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.6, delay: idx * 0.08 }}
+          whileHover={{
+            scale: 1.04,
+            boxShadow: '0 4px 32px 0 rgba(30,64,175,0.10)',
+            borderColor: '#1e40af',
+            backgroundColor: 'rgba(30,64,175,0.04)'
+          }}
+          className={cn(
+            "flex flex-col items-center justify-center text-center gap-4 bg-white/70 backdrop-blur-md rounded-2xl shadow-lg px-6 py-8 min-w-0 border border-blue-100 transition-all duration-200 hover:bg-blue-50/60 hover:border-blue-800 hover:shadow-xl",
+            "sm:gap-3 md:gap-4"
+          )}
+        >
+          <div className="flex items-center justify-center mb-0">
+            {item.icon}
           </div>
-        </section>
+
+          <h3 className="text-base md:text-lg font-semibold text-blue-900 mb-1 uppercase tracking-wide">
+            {item.title}
+          </h3>
+
+          {/* <p className="text-sm md:text-base text-gray-600 leading-relaxed max-w-xs">
+            {item.desc}
+          </p> */}
+        </motion.div>
+      ))}
+    </div>
+  </div>
+</section>
 
      {/* Our Proven Process section */}
-        <section className="py-16 bg-gray-50 dark:bg-gray-900">
-                  <div className="container">
-                    {/* Section Heading */}
-                    <div className="text-center mb-8 sm:mb-10">
-                      <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.4, ease: "easeOut" }}
-                      >
-                        <span className="text-red-600 font-medium uppercase tracking-wide text-xs sm:text-sm block mb-2">
-                          Our Proven Process
-                        </span>
-                        <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-2 md:mb-4 text-gray-900 dark:text-white">
-                          Our Work Process to Transform Content into
-                        </h2>
-                        <div className="w-16 sm:w-20 h-1 bg-red-600 mx-auto mb-4 sm:mb-6"></div>
-                        {/* <p className="max-w-xl mx-auto text-sm sm:text-base text-gray-700 dark:text-gray-300">
-                          From strategy to deployment, our process ensures impactful, scalable, and reliable AI &amp; ML solutions tailored to your business.
-                        </p> */}
-                      </motion.div>
-                    </div>
-        
-                    {/* Process Steps + Right Panel */}
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                      {/* Left Steps */}
-                      <div>
-                        <div className="space-y-6">
-                          {[
-                            {
-                              step: "01",
-                              title: "Content Discovery & Assessment",
-                              description: "We analyze objectives, audience, existing content, platforms, and compliance requirements to define scope and success criteria.",
-                            },
-                            {
-                              step: "02",
-                              title: "Strategy & Content Planning",
-                              description: "We create a content strategy, learning approach, format selection, timelines, and delivery roadmap aligned with your goals.",
-                            },
-                            {
-                              step: "03",
-                              title: "Content Development & Conversion",
-                              description: "We develop, convert, and structure content using industry standards, ensuring accuracy, consistency, and digital readiness.",
-                            },
-                            {
-                              step: "04",
-                              title: " Quality, Accessibility & Validation",
-                              description: "We conduct thorough QA, accessibility testing, and platform validation to meet WCAG, technical, and functional requirements.",
-                            },
-                            {
-                              step: "05",
-                              title: "Deployment & Continuous Support",
-                              description: "We deploy content to target platforms, integrate systems, and provide ongoing support, updates, and optimization.",
-                            },
-                            {
-                              step: "06",
-                              title: "Monitoring & Continuous Optimization",
-                              description: "Track performance, improve models, and ensure long-term scalability.",
-                            },
-                          ].map((item, index) => (
-                            <div key={index} className="flex">
-                              <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-primary text-white dark:text-white font-bold">
-                                {item.step}
-                              </div>
-                              <div className="ml-4">
-                                <h3 className="text-xl font-semibold mb-2 text-black dark:text-white">
-                                  {item.title}
-                                </h3>
-                                <p className="text-gray-700 dark:text-gray-300">{item.description}</p>
-                              </div>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-        
-                      {/* Right Highlight Box */}
-                      <div className="relative h-[500px] w-full rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800">
-                        <div className="absolute inset-0 z-10 rounded-xl bg-gradient-to-r from-blue-600/20 to-blue-600/5"></div>
-                        <div className="absolute inset-0 flex items-center justify-center z-20">
-                          <div className="text-center p-8 bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm rounded-xl border border-gray-200 dark:border-gray-700 mx-4">
-                            <h3 className="text-2xl font-bold mb-4 text-gray-900 dark:text-white">
-                              Need a Custom Digital Content Strategy?
-                            </h3>
-                            <p className="mb-6 max-w-sm mx-auto text-gray-700 dark:text-gray-300">
-                             Our experts help convert, structure, and deliver high-quality digital content that enhances learning, improves accessibility, and ensures seamless multi-platform delivery.
-                            </p>
-                            <Button
-                              variant="outline"
-                              className="bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-700 dark:hover:bg-blue-600 dark:text-white group"
-                            >
-                              <a href="/contact">Contact Our Team</a>
-                            </Button>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
-        
+              <OurProvenProcess/>
 
       <section className="pb-12 mt-10 py-10 bg-blue-800 text-white text-center mb-9">
       <motion.div
@@ -497,146 +416,9 @@ export default function AIMlDevelopmentPage() {
 </section>
 
       {/* Client Reviews */}
-      <section className="py-16 bg-white dark:bg-gray-900 transition-colors duration-300">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Testimonials Header */}
-          <div className="text-center mb-12">
-            <span className="text-primary font-semibold uppercase tracking-wide text-xs md:text-sm block mb-2">
-              What Our Clients Say
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-2 md:mb-4 leading-tight text-gray-900 dark:text-white">
-              Trusted Voices, Real Results
-            </h2>
-            <div className="w-20 h-1 bg-primary mb-6 mx-auto"></div>
-            <p className="text-gray-700 dark:text-gray-300 text-base max-w-3xl mx-auto">
-              Don&apos;t just take our word for it. Hear directly from the businesses we&apos;ve helped empower and transform.
-            </p>
-          </div>
+    
+    <TestimonialsSection/>
 
-          {/* Testimonials Grid */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Testimonial Card 1 */}
-            <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 shadow-lg hover:shadow-xl dark:shadow-gray-700/20 dark:hover:shadow-gray-700/40 transition-all duration-300 transform hover:-translate-y-1">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 rounded-full bg-blue-600 dark:bg-blue-500 flex items-center justify-center text-white font-bold text-lg mr-4 shadow-md">
-                  JD
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900 dark:text-white">Jane Doe</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">CEO, Innovate Solutions</p>
-                </div>
-              </div>
-              <p className="text-gray-700 dark:text-gray-300 leading-relaxed italic mb-4">
-              &apos;Techbrill transformed our online presence. Their expertise and dedication are unmatched. We&apos;ve seen a significant increase in engagement and conversions since partnering with them.&apos;
-              </p>
-              <div className="flex items-center justify-between text-sm text-gray-500 dark:text-gray-400">
-                <span>⭐️⭐️⭐️⭐️⭐️</span>
-                <span>Kothri Kalan, MP</span>
-              </div>
-            </div>
-
-            {/* Testimonial Card 2 */}
-            <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 shadow-lg hover:shadow-xl dark:shadow-gray-700/20 dark:hover:shadow-gray-700/40 transition-all duration-300 transform hover:-translate-y-1">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 rounded-full bg-red-600 dark:bg-red-500 flex items-center justify-center text-white font-bold text-lg mr-4 shadow-md">
-                  SM
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900 dark:text-white">Sameer Malik</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">Founder, Global Reach</p>
-                </div>
-              </div>
-              <p className="text-gray-700 dark:text-gray-300 leading-relaxed italic mb-4">
-              &apos;The team at Techbrill delivered beyond our expectations. Their strategic insights and flawless execution have been instrumental in our recent growth. Highly recommended!&apos;
-              </p>
-              <div className="flex items-center justify-between text-sm text-gray-500 dark:text-gray-400">
-                <span>⭐️⭐️⭐️⭐️⭐️</span>
-                <span>New Delhi, India</span>
-              </div>
-            </div>
-
-            {/* Testimonial Card 3 */}
-            <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 shadow-lg hover:shadow-xl dark:shadow-gray-700/20 dark:hover:shadow-gray-700/40 transition-all duration-300 transform hover:-translate-y-1">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 rounded-full bg-green-600 dark:bg-green-500 flex items-center justify-center text-white font-bold text-lg mr-4 shadow-md">
-                  AS
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900 dark:text-white">Ananya Sharma</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">Marketing Director, FutureTech</p>
-                </div>
-              </div>
-              <p className="text-gray-700 dark:text-gray-300 leading-relaxed italic mb-4">
-              &apos;From concept to completion, Techbrill was a pleasure to work with. Their deep understanding of technology and commitment to our vision made all the difference.&apos;
-              </p>
-              <div className="flex items-center justify-between text-sm text-gray-500 dark:text-gray-400">
-                <span>⭐️⭐️⭐️⭐️⭐️</span>
-                <span>Bengaluru, India</span>
-              </div>
-            </div>
-
-            {/* Testimonial Card 4 (example of more cards) */}
-            <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 shadow-lg hover:shadow-xl dark:shadow-gray-700/20 dark:hover:shadow-gray-700/40 transition-all duration-300 transform hover:-translate-y-1">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 rounded-full bg-yellow-600 dark:bg-yellow-500 flex items-center justify-center text-white font-bold text-lg mr-4 shadow-md">
-                  RK
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900 dark:text-white">Rahul Kumar</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">Project Manager, Alpha Innovations</p>
-                </div>
-              </div>
-              <p className="text-gray-700 dark:text-gray-300 leading-relaxed italic mb-4">
-              &apos;Their technical support is phenomenal. Any issue we faced was addressed promptly and efficiently. A true partner in our digital journey.&apos;
-              </p>
-              <div className="flex items-center justify-between text-sm text-gray-500 dark:text-gray-400">
-                <span>⭐️⭐️⭐️⭐️⭐️</span>
-                <span>Mumbai, India</span>
-              </div>
-            </div>
-
-            {/* Testimonial Card 5 */}
-            <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 shadow-lg hover:shadow-xl dark:shadow-gray-700/20 dark:hover:shadow-gray-700/40 transition-all duration-300 transform hover:-translate-y-1">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 rounded-full bg-purple-600 dark:bg-purple-500 flex items-center justify-center text-white font-bold text-lg mr-4 shadow-md">
-                  LS
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900 dark:text-white">Lakshmi Singh</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">CTO, Visionary Systems</p>
-                </div>
-              </div>
-              <p className="text-gray-700 dark:text-gray-300 leading-relaxed italic mb-4">
-              &quot;Techbrill&apos;s secure and scalable solutions have provided us with a robust foundation for our expanding operations. Their expertise is invaluable.&apos;
-              </p>
-              <div className="flex items-center justify-between text-sm text-gray-500 dark:text-gray-400">
-                <span>⭐️⭐️⭐️⭐️⭐️</span>
-                <span>Chennai, India</span>
-              </div>
-            </div>
-
-            {/* Testimonial Card 6 */}
-            <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 shadow-lg hover:shadow-xl dark:shadow-gray-700/20 dark:hover:shadow-gray-700/40 transition-all duration-300 transform hover:-translate-y-1">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 rounded-full bg-pink-600 dark:bg-pink-500 flex items-center justify-center text-white font-bold text-lg mr-4 shadow-md">
-                  DP
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900 dark:text-white">Divya Patel</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">Operations Head, Zenith Corp</p>
-                </div>
-              </div>
-              <p className="text-gray-700 dark:text-gray-300 leading-relaxed italic mb-4">
-              &quot;The custom software development from Techbrill has streamlined our operations significantly. Their attention to detail and client satisfaction is commendable.&quot;
-              </p>
-              <div className="flex items-center justify-between text-sm text-gray-500 dark:text-gray-400">
-                <span>⭐️⭐️⭐️⭐️⭐️</span>
-                <span>Ahmedabad, India</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
        <section>
           <FaqSection />

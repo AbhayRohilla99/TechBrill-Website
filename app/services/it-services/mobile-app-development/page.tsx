@@ -234,7 +234,7 @@ export default function MobileAppDevelopmentPage() {
 
 
         {/* 6. Dev Process Section */}
-        <WorkProcessMob />
+        < WorkProcessMob />
 
 
         

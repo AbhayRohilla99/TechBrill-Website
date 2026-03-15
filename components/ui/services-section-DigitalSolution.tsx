@@ -26,6 +26,8 @@ const quickServices = [
       "Scalable LMS platforms to manage, deliver, and track digital learning efficiently.",
     icon: GraduationCap,
     targetId: "lms-solutions",
+    iconBg: "bg-blue-600",
+    iconText: "text-white",
   },
   {
     title: "eLearning & Corporate Training",
@@ -33,6 +35,8 @@ const quickServices = [
       "Engaging training solutions for onboarding, compliance, and skill development.",
     icon: BookOpen,
     targetId: "elearning-corporate-training",
+    iconBg: "bg-green-500",
+    iconText: "text-white",
   },
   {
     title: "Content Conversion & Digitization",
@@ -40,6 +44,8 @@ const quickServices = [
       "Transforming legacy content into structured, digital-ready formats.",
     icon: RefreshCw,
     targetId: "content-conversion-digitization",
+    iconBg: "bg-violet-600",
+    iconText: "text-white",
   },
   {
     title: "Accessibility & Compliance",
@@ -47,6 +53,8 @@ const quickServices = [
       "WCAG-compliant content ensuring inclusive learning experiences.",
     icon: ShieldCheck,
     targetId: "accessibility-compliance",
+    iconBg: "bg-sky-500",
+    iconText: "text-white",
   },
 ];
 
@@ -61,7 +69,7 @@ export default function ServicesSection() {
   return (
     <>
       {/* Intro Section */}
-      <section className="py-16 bg-white dark:bg-gray-950">
+      <section className="py-16 bg-white dark:bg-[#111827]">
         <div className="container mx-auto max-w-6xl px-4">
           <div className="flex flex-col md:flex-row items-center gap-9">
             {/* Left: Image */}
@@ -76,7 +84,7 @@ export default function ServicesSection() {
                 <div className="relative w-full h-[500px] rounded-xl overflow-hidden">
                   <Image
                     src="/images/services/web-design-hero.jpg"
-                    alt="Code editor with web development code"
+                    alt="Digital content solutions"
                     fill
                     className="object-cover"
                     priority
@@ -107,37 +115,31 @@ export default function ServicesSection() {
               transition={{ duration: 0.7 }}
             >
               <h3 className="text-sm font-semibold uppercase tracking-wide text-red-600 dark:text-blue-400 mb-3">
-               TRANSFORMING CONTENT INTO DIGITAL EXPERIENCES
+                TRANSFORMING CONTENT INTO DIGITAL EXPERIENCES
               </h3>
 
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-gray-900 dark:text-white">
-                Empowering Businesses with Scalable Digital Content Solutions
+                End-to-End LMS, eLearning, Corporate Training, and Content
+                Conversion Services
               </h2>
 
               <div className="h-1 w-28 bg-red-600 mb-3" />
 
               <p className="text-gray-600 dark:text-white mb-2">
-                Digital Content Solutions help organizations transform
-                traditional content into engaging, accessible, and scalable
-                digital experiences. By leveraging modern technologies and
-                structured workflows, businesses can deliver knowledge,
-                training, and information more efficiently across multiple
-                platforms and devices.
+                At Techbrill Solutions, we deliver end-to-end Content Solutions
+                across education, publishing, and corporate training. Our
+                services include Learning Management Systems (LMS), corporate
+                training solutions, and large-scale content conversion. We help
+                organizations create, manage, and transform content into
+                structured, interactive, and accessible digital formats that
+                support modern learning platforms, workforce development, and
+                multi-channel content delivery.
               </p>
 
               <p className="text-gray-600 dark:text-white mb-5">
-                At Techbrill Solutions, we provide comprehensive digital content
-                services including content digitization, eLearning development,
-                multimedia integration, and content management solutions.
-              </p>
-
-              <p className="text-gray-600 dark:text-white mb-5">
-                Our team of content strategists, designers, and technology
-                experts works closely with clients to develop tailored solutions
-                that align with their business goals. We are committed to
-                delivering innovative digital content experiences that help
-                organizations educate, engage, and grow in an increasingly
-                digital world.
+                Our experienced team combines content expertise with technology
+                to build scalable, standards-compliant, and future-ready
+                solutions that drive measurable learning and business outcomes.
               </p>
 
               <AnimatedSection animation="fade" delay={0.6}>
@@ -163,9 +165,9 @@ export default function ServicesSection() {
       </section>
 
       {/* Services Section */}
-      <section className="pt-13 pb-8 bg-white dark:bg-gray-950">
+      <section className="pt-13 pb-8 bg-white dark:bg-[#111827]">
         <div className="container mx-auto px-4 max-w-6xl">
-          {/* Heading First */}
+          {/* Heading */}
           <div className="text-center mb-10 md:mb-12">
             <h2 className="text-sm font-semibold uppercase tracking-wide text-red-600 dark:text-blue-400">
               CORE OFFERINGS
@@ -184,7 +186,7 @@ export default function ServicesSection() {
             </h3>
           </div>
 
-          {/* Quick Service Cards - moved under heading */}
+          {/* Quick Service Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 mb-16">
             {quickServices.map((service, index) => {
               const IconComponent = service.icon;
@@ -197,16 +199,22 @@ export default function ServicesSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 0.5, delay: index * 0.08 }}
-                  whileHover={{ y: -6 }}
-                  className="text-left rounded-3xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm hover:shadow-xl transition-all duration-300 p-8"
+                  whileHover={{ y: -8, scale: 1.01 }}
+                  className="group text-left rounded-3xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm hover:shadow-2xl hover:border-blue-300 dark:hover:border-blue-700 transition-all duration-300 p-6"
                 >
-                  <div className="w-14 h-14 rounded-2xl bg-gray-50 dark:bg-gray-800 flex items-center justify-center mb-6 border border-gray-100 dark:border-gray-700">
-                    <IconComponent className="w-8 h-8 text-slate-800 dark:text-white" />
-                  </div>
+                  <div className="flex items-start gap-4 mb-5">
+                    <div
+                      className={`w-14 h-14 rounded-2xl flex items-center justify-center shadow-sm shrink-0 ${service.iconBg}`}
+                    >
+                      <IconComponent
+                        className={`w-7 h-7 ${service.iconText} group-hover:scale-110 transition-transform duration-300`}
+                      />
+                    </div>
 
-                  <h3 className="text-2xl font-semibold text-gray-900 dark:text-white leading-snug mb-5">
-                    {service.title}
-                  </h3>
+                    <h3 className="text-xl font-semibold text-gray-900 dark:text-white leading-snug pt-1 group-hover:text-blue-700 dark:group-hover:text-blue-300 transition-colors duration-300">
+                      {service.title}
+                    </h3>
+                  </div>
 
                   <p className="text-gray-600 dark:text-gray-300 text-base leading-8">
                     {service.description}
@@ -228,20 +236,25 @@ export default function ServicesSection() {
               <p className="text-gray-600 dark:text-white mb-4">
                 We design and implement scalable Learning Management System
                 solutions that enable organizations to deliver, manage, and
-                track digital learning programs efficiently.
+                track digital learning programs efficiently, with strong
+                analytics, seamless integrations, and flexible deployment
+                options.
               </p>
               <ul className="list-disc list-inside text-gray-500 dark:text-white space-y-2 ml-2">
-                <li>LMS Setup – Platform configuration</li>
-                <li>User Management – Role-based access</li>
-                <li>Learning Analytics – Performance insights</li>
-                <li>Ongoing Support and optimization</li>
+                <li>
+                  LMS Setup – Platform configuration, customization, and
+                  deployment
+                </li>
+                <li>
+                  User Management – Role-based access and learner administration
+                </li>
+                <li>
+                  Learning Analytics – Progress tracking and performance
+                  insights
+                </li>
+                <li>Standards Ready – SCORM and xAPI compliance</li>
+                <li>Ongoing Support – Maintenance, upgrades, and optimization</li>
               </ul>
-
-              <Button asChild className="mt-4">
-                <a href="/services/it-services/ai-ml-development">
-                  Explore more
-                </a>
-              </Button>
             </div>
 
             <div className="w-full md:w-1/2">
@@ -288,20 +301,24 @@ export default function ServicesSection() {
               </h3>
               <p className="text-gray-600 dark:text-white mb-4">
                 We develop engaging eLearning and corporate training solutions
-                for onboarding, compliance, and skill development.
+                that support onboarding, compliance, and skill development
+                through interactive content, flexible delivery models, and
+                measurable learning outcomes aligned with business objectives.
               </p>
               <ul className="list-disc list-inside text-gray-500 dark:text-white space-y-2 ml-2">
-                <li>Self-Paced Learning</li>
-                <li>Instructor-Led Training</li>
-                <li>Interactive Content</li>
-                <li>Performance Tracking</li>
+                <li>
+                  Self-Paced Learning – Anytime, anywhere digital training
+                </li>
+                <li>
+                  Instructor-Led Training – Virtual and classroom learning
+                  support
+                </li>
+                <li>Interactive Content – Videos, quizzes, and simulations</li>
+                <li>Custom Branding – Branded and localized learning assets</li>
+                <li>
+                  Performance Tracking – Learner progress and assessment reports
+                </li>
               </ul>
-
-              <Button asChild className="mt-4">
-                <a href="/services/ai-automation/generative-ai">
-                  Explore more
-                </a>
-              </Button>
             </div>
 
             <div className="w-full md:w-1/2">
@@ -347,21 +364,22 @@ export default function ServicesSection() {
                 Content Conversion & Digitization
               </h3>
               <p className="text-gray-600 dark:text-white mb-4">
-                We convert legacy and print content into structured digital
-                formats.
+                We convert legacy and print content into structured,
+                digital-ready formats that ensure consistency, accuracy, and
+                compatibility across learning platforms, publishing systems,
+                devices, and distribution channels.
               </p>
               <ul className="list-disc list-inside text-gray-500 dark:text-white space-y-2 ml-2">
-                <li>PDF & Word Conversion</li>
-                <li>XML, HTML, ePub outputs</li>
-                <li>Content Structuring</li>
-                <li>Mobile optimization</li>
+                <li>
+                  Source Conversion – PDF, Word, and InDesign transformation
+                </li>
+                <li>Digital Formats – XML, HTML, ePub, and SCORM outputs</li>
+                <li>
+                  Content Structuring – Metadata tagging and logical hierarchy
+                </li>
+                <li>Multi-Device Ready – Optimized for web and mobile</li>
+                <li>Quality Assurance – Validation and accuracy checks</li>
               </ul>
-
-              <Button asChild className="mt-4">
-                <a href="/services/it-services/ai-ml-development">
-                  Explore more
-                </a>
-              </Button>
             </div>
 
             <div className="w-full md:w-1/2">
@@ -407,20 +425,26 @@ export default function ServicesSection() {
                 Content Accessibility & Compliance
               </h3>
               <p className="text-gray-600 dark:text-white mb-4">
-                We ensure digital content meets global accessibility standards.
+                We ensure digital content meets global accessibility and
+                compliance standards, enabling inclusive learning experiences
+                while supporting regulatory requirements and usability for users
+                with diverse abilities.
               </p>
               <ul className="list-disc list-inside text-gray-500 dark:text-white space-y-2 ml-2">
-                <li>Inclusive Design</li>
-                <li>Accessible eLearning</li>
-                <li>Accessibility Testing</li>
-                <li>Compliance Reports</li>
+                <li>
+                  WCAG Compliance – Global accessibility standards alignment
+                </li>
+                <li>
+                  Inclusive Design – Screen reader and keyboard accessibility
+                </li>
+                <li>
+                  Accessible Formats – Documents and eLearning accessibility
+                </li>
+                <li>Accessibility Testing – Manual and automated audits</li>
+                <li>
+                  Compliance Reports – Documentation and remediation support
+                </li>
               </ul>
-
-              <Button asChild className="mt-4">
-                <a href="/services/ai-automation/data-analytics">
-                  Explore more
-                </a>
-              </Button>
             </div>
 
             <div className="w-full md:w-1/2">
